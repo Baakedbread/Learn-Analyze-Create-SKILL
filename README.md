@@ -1,6 +1,6 @@
 # Learn Video Style
 
-The free Claude skill from my YouTube video on the **Bakedbread** channel.
+The free Claude skill from my YouTube video **Easy VIRAL  Animated Shorts Using Claude FOR FREE**.
 
 It teaches Claude to study any video **one frame at a time** and write its style down as numbers instead of vague words like "energetic" or "vibrant": cuts, camera speed, light, color, captions, pacing and sound. Then Claude measures *your* video the same way, puts the two side by side, and tells you exactly what is off.
 
